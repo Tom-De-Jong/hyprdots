@@ -1,10 +1,10 @@
 * {
-    font-family: "JetBrainsMono Nerd Font";
-    font-size: 14px;
+    font-family: "Chicago 12";
+    font-size: 18px;
 }
 
 window {
-    background-color: #2d2d2d;
+    background-color: #ffffff;
     border-radius: 0px;
     border: 2px solid #464646;
 }
@@ -14,8 +14,8 @@ window {
     padding: 10px;
     border-radius: 0px;
     border: none;
-    background-color: #494949;
-    color: #cdd6f4;
+    background-color: #000000;
+    color: #ffffff;
 }
 
 #inner-box {
@@ -39,12 +39,12 @@ window {
     padding: 10px;
     border-radius: 0px;
     background-color: transparent;
-    color: #f6f6f6;
+    color: #000000;
 }
 
 #entry:selected {
-    background-color: #626262;
-    color: #ffffff;
+    background-color: #000000;
+    color: #000000;
 }
 
 #entry:hover {
